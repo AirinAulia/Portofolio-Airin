@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Airin Aulia Rachman | Information Systems &amp; Administration Portfolio</title>
+  <meta name="description" content="Portfolio of Airin Aulia Rachman — Information Systems student at Universitas Pamulang specializing in finance administration, technology administration, data organization, and UI/UX.">
+  <meta name="author" content="Airin Aulia Rachman">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Airin Aulia Rachman | Portfolio">
+  <meta property="og:description" content="Turning Ideas Into Digital Solutions. Information Systems student at Universitas Pamulang &amp; Administration Professional.">
+  <meta property="og:image" content="assets/profile.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="pill-nav" aria-label="Primary Navigation">
+      <a href="#home" class="on" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button type="button" id="langToggle" class="lang-btn" aria-label="Switch to Indonesian" title="Toggle English / Indonesia">ID</button>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="home" class="hero-section">
+      <div class="container hero">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="statusPill">Open to Administration &amp; IT Opportunities</span>
+          </div>
+          <h1>Airin Aulia<br><span class="g">Rachman</span></h1>
+          <div class="typed" id="ty" aria-live="polite"></div>
+          <p class="slog" data-i18n="heroSlog">Turning Ideas Into Digital Solutions.</p>
+          <p class="mute hero-desc" data-i18n="heroDesc">I’m an Information Systems student at Universitas Pamulang who works in administration. I bring order to data, documents, and processes, and I’m growing into technology and business operations.</p>
+
+          <div class="row">
+            <a class="btn primary" href="#projects" data-i18n="btnProjects">View Projects →</a>
+            <a class="btn" href="#contact" data-i18n="btnContact">Contact Me</a>
+          </div>
+
+          <div class="hero-social">
+            <span class="tag" data-i18n="findMe">FIND ME</span>
+            <a href="https://www.instagram.com/airinnnliaa" target="_blank" rel="noopener noreferrer">Instagram · @airinnnliaa</a>
+            <span class="mute" aria-hidden="true">•</span>
+            <a href="mailto:airinauliarachman90@gmail.com">airinauliarachman90@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Swinging Lanyard ID Card -->
+        <div class="lan" aria-label="Digital Identity Card">
+          <div class="pendulum">
+            <div class="strap" aria-hidden="true"></div>
+            <div class="clip" aria-hidden="true"></div>
+            <div class="id-card">
+              <div class="slot" aria-hidden="true"></div>
+              <div class="ph">
+                <img src="assets/profile.png" alt="Portrait of Airin Aulia Rachman" width="214" height="232">
+              </div>
+              <h3>Airin Aulia Rachman</h3>
+              <p>Information Systems · UNPAM</p>
+              <div class="bd">STUDENT · ADMIN</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container rv">
+        <h2 data-i18n="aboutTitle">About Me</h2>
+        <div class="ab" style="margin-top: 34px;">
+          <div>
+            <div class="about-photo-box">
+              <img src="assets/profile.png" alt="Airin Aulia Rachman" loading="lazy">
+            </div>
+            <div class="big g" data-i18n="aboutHi">Hi, I’m</div>
+            <div class="big">Airin Aulia<br>Rachman</div>
+            <div class="stats">
+              <div class="st"><b>2</b><span data-i18n="statExp">Work Roles</span></div>
+              <div class="st"><b>8</b><span data-i18n="statSkills">Core Skills</span></div>
+              <div class="st"><b>3</b><span data-i18n="statProjects">Case Projects</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <p data-i18n="aboutP1">I am a motivated, responsible, and adaptable individual with a strong passion for continuous learning, personal development, and professional growth.</p>
+            <p data-i18n="aboutP2">I graduated from senior high school with a major in Science and Engineering (IPA – Teknik). After graduation, I initially pursued higher education through Indonesia’s National Selection Based on Achievement (SNBP). Although I was not selected, I viewed this experience as an opportunity to explore alternative paths and build a stronger foundation for my future.</p>
+            <p data-i18n="aboutP3">Rather than giving up on my educational goals, I decided to begin my professional journey while continuing my studies. Currently, I am pursuing a degree in Information Systems at Universitas Pamulang while working in the administrative field.</p>
+            <p data-i18n="aboutP4">These experiences have helped me develop skills in administrative management, data processing, document handling, financial administration, organization, and attention to detail. I believe dedication, consistency, and a willingness to learn are essential to achieving long-term success.</p>
+
+            <div class="tag" style="margin-top: 22px;" data-i18n="interestsTag">INTERESTS</div>
+            <div class="chips">
+              <span>Information Technology</span>
+              <span>Digital Business</span>
+              <span>System Development</span>
+              <span>Business Operations</span>
+            </div>
+
+            <div class="tag" data-i18n="visionTag">VISION &amp; CAREER GOAL</div>
+            <p style="margin-top: 6px;" class="mute" data-i18n="visionDesc">To become a competent professional who can contribute positively to the workplace, particularly in administration, business operations, and information technology.</p>
+
+            <div class="pq">
+              <small data-i18n="philTag">PERSONAL PHILOSOPHY</small>
+              <span data-i18n="philQuote">“Every opportunity is a chance to learn, every challenge is a chance to grow, and every step forward brings me closer to my goals.”</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container rv">
+        <h2 data-i18n="skillsTitle">Skills &amp; Competencies</h2>
+        <p class="sub" data-i18n="skillsSub">A balanced mix of technical foundations and the administrative habits I rely on every day.</p>
+
+        <div class="skills-grid">
+          <article class="card">
+            <div class="ic" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Programming Fundamentals</h3>
+            <p>Logic, algorithms, and core structured coding concepts.</p>
+            <span class="skill-cat">Technical</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">⛁</div>
+            <h3>Database Management (SQL)</h3>
+            <p>Designing tables, querying, and organizing structured data.</p>
+            <span class="skill-cat">Technical</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">◇</div>
+            <h3>UI/UX Design</h3>
+            <p>Wireframing and crafting clear, usable interfaces built around people.</p>
+            <span class="skill-cat">Design</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">✦</div>
+            <h3>Artificial Intelligence Fundamentals</h3>
+            <p>Core AI concepts and practical ways intelligent tools support modern workflows.</p>
+            <span class="skill-cat">Technical</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">▦</div>
+            <h3>Microsoft Office</h3>
+            <p>Word, Excel, and PowerPoint for structured reports, tables, and records.</p>
+            <span class="skill-cat">Productivity</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">▤</div>
+            <h3>Financial &amp; Document Administration</h3>
+            <p>Transaction recording, document control, and detail-oriented record keeping.</p>
+            <span class="skill-cat">Administration</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">✓</div>
+            <h3>Problem Solving</h3>
+            <p>Breaking complex tasks into clear steps and finding practical fixes.</p>
+            <span class="skill-cat">Soft Skill</span>
+          </article>
+
+          <article class="card">
+            <div class="ic" aria-hidden="true">☰</div>
+            <h3>Communication</h3>
+            <p>Clear, respectful, and professional coordination across teams.</p>
+            <span class="skill-cat">Soft Skill</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container rv">
+        <h2 data-i18n="projectsTitle">Featured Projects</h2>
+        <p class="sub" data-i18n="projectsSub">Academic, personal, and UI/UX work presented as structured case cards. Click any project to inspect details.</p>
+
+        <div class="tabs" role="group" aria-label="Filter projects by category">
+          <button type="button" class="on" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+          <button type="button" data-filter="academic" aria-pressed="false" data-i18n="filterAcademic">Academic</button>
+          <button type="button" data-filter="personal" aria-pressed="false" data-i18n="filterPersonal">Personal</button>
+          <button type="button" data-filter="uiux" aria-pressed="false" data-i18n="filterUiux">UI/UX</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="academic" data-project="student-dashboard" tabindex="0" role="button" aria-label="Open Student Data Dashboard case study">
+            <div class="im" aria-hidden="true">
+              <svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="8" y="8" width="224" height="134" rx="12"/>
+                <rect x="20" y="20" width="60" height="30" rx="6"/>
+                <rect x="90" y="20" width="60" height="30" rx="6"/>
+                <rect x="160" y="20" width="60" height="30" rx="6"/>
+                <rect x="26" y="112" width="18" height="20" fill="currentColor"/>
+                <rect x="54" y="92" width="18" height="40" fill="currentColor"/>
+                <rect x="82" y="102" width="18" height="30" fill="currentColor"/>
+                <path d="M120 120 150 90 180 105 212 70"/>
+              </svg>
+            </div>
+            <small>Academic</small>
+            <h3>Student Data Dashboard</h3>
+            <p>An information system concept that turns student records into a simple dashboard for monitoring and reporting.</p>
+            <div class="tags-row">
+              <span>SQL</span>
+              <span>Excel</span>
+              <span>Figma</span>
+            </div>
+            <span class="card-cta" data-i18n="viewCase">View Case Study →</span>
+          </article>
+
+          <article class="card project-card" data-category="personal" data-project="finance-tracker" tabindex="0" role="button" aria-label="Open Finance Admin Tracker case study">
+            <div class="im" aria-hidden="true">
+              <svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="20" y="14" width="200" height="122" rx="10"/>
+                <path d="M20 44h200M20 74h200M20 104h200M80 14v122M150 14v122"/>
+                <rect x="88" y="50" width="54" height="18" fill="currentColor" opacity=".8"/>
+                <rect x="28" y="80" width="44" height="18" fill="currentColor" opacity=".35"/>
+                <circle cx="188" cy="118" r="9" fill="currentColor"/>
+              </svg>
+            </div>
+            <small>Personal</small>
+            <h3>Finance Admin Tracker</h3>
+            <p>A structured spreadsheet system for recording transactions and organizing financial documents with accuracy.</p>
+            <div class="tags-row">
+              <span>Excel</span>
+              <span>Data Entry</span>
+              <span>Documentation</span>
+            </div>
+            <span class="card-cta" data-i18n="viewCase">View Case Study →</span>
+          </article>
+
+          <article class="card project-card" data-category="uiux" data-project="campus-app" tabindex="0" role="button" aria-label="Open Campus Service App case study">
+            <div class="im" aria-hidden="true">
+              <svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="86" y="6" width="68" height="138" rx="12"/>
+                <rect x="96" y="22" width="48" height="26" rx="6" fill="currentColor" opacity=".8"/>
+                <rect x="96" y="56" width="22" height="22" rx="6"/>
+                <rect x="122" y="56" width="22" height="22" rx="6"/>
+                <rect x="96" y="86" width="48" height="8" rx="4"/>
+                <rect x="96" y="100" width="34" height="8" rx="4"/>
+                <circle cx="120" cy="126" r="5"/>
+              </svg>
+            </div>
+            <small>UI/UX</small>
+            <h3>Campus Service App</h3>
+            <p>A mobile interface concept for campus information and services, with a focus on clear navigation.</p>
+            <div class="tags-row">
+              <span>Figma</span>
+              <span>Wireframe</span>
+              <span>Prototype</span>
+            </div>
+            <span class="card-cta" data-i18n="viewCase">View Case Study →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience">
+      <div class="container rv">
+        <h2 data-i18n="expSectionTitle">Experience &amp; Education</h2>
+        <p class="sub" data-i18n="expSectionSub">Combining hands-on administrative work with formal Information Systems studies.</p>
+
+        <div class="two">
+          <div>
+            <h3 class="col-title" data-i18n="workHeading">Work Experience</h3>
+            <div class="tl">
+              <div class="item">
+                <h3>PT. Artha</h3>
+                <div class="d">Finance Administration · September 2026 – Present</div>
+                <ul>
+                  <li>Support daily financial administrative activities.</li>
+                  <li>Assist with financial data recording and document management.</li>
+                  <li>Maintain accuracy and organization in administrative tasks.</li>
+                  <li>Support financial documentation and operational processes.</li>
+                </ul>
+              </div>
+
+              <div class="item">
+                <h3>PT. Yalala Global Kuliner</h3>
+                <div class="d">Technology Administration · June 2026 – August 2026</div>
+                <ul>
+                  <li>Supported administrative and operational activities.</li>
+                  <li>Assisted with data management and administrative processes.</li>
+                  <li>Developed skills in technology utilization and organizational tasks.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="col-title" data-i18n="eduHeading">Education</h3>
+            <div class="tl">
+              <div class="item">
+                <h3>Universitas Pamulang</h3>
+                <div class="d">Bachelor’s Degree in Information Systems · Currently Enrolled</div>
+                <ul>
+                  <li>Studying information systems, database management (SQL), programming fundamentals, and digital business concepts.</li>
+                </ul>
+              </div>
+
+              <div class="item">
+                <h3>Senior High School</h3>
+                <div class="d">Science and Engineering (IPA – Teknik) · Graduate</div>
+                <ul>
+                  <li>Built strong analytical thinking, structured problem-solving, and technical discipline.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container rv">
+        <h2><span data-i18n="contactTitlePre">Different Path, </span><span class="g" data-i18n="contactTitleGrad">Same Ambition.</span></h2>
+        <p class="sub" data-i18n="contactSub">Building my future through dedication, experience, and continuous learning.</p>
+
+        <div class="contact-grid">
+          <div class="panel">
+            <div class="tag" style="margin-bottom: 16px;" data-i18n="contactTag">DIRECT CHANNELS</div>
+
+            <a class="lk" href="mailto:airinauliarachman90@gmail.com">
+              <span>Email<small>airinauliarachman90@gmail.com</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a class="lk" href="https://www.instagram.com/airinnnliaa" target="_blank" rel="noopener noreferrer">
+              <span>Instagram<small>@airinnnliaa</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <div class="copy-row">
+              <button type="button" id="copyEmailBtn" class="btn" style="width: 100%;" data-i18n="copyEmailBtn">Copy Email Address</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="tag" style="margin-bottom: 16px;" data-i18n="formTag">SEND A QUICK MESSAGE</div>
+            <form id="contactForm">
+              <label for="senderName" data-i18n="labelName">Your Name</label>
+              <input id="senderName" name="name" type="text" required placeholder="e.g. Budi Santoso">
+
+              <label for="senderEmail" data-i18n="labelEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" required placeholder="you@example.com">
+
+              <label for="senderMsg" data-i18n="labelMsg">Message</label>
+              <textarea id="senderMsg" name="message" rows="4" required placeholder="Hello Airin, I would like to connect regarding..."></textarea>
+
+              <button type="submit" class="btn primary" style="width: 100%;" data-i18n="sendBtn">Open in Email App →</button>
+              <p class="form-hint" data-i18n="formHint">Submitting opens your default email client with your message pre-filled to Airin.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>
+        <b style="color: var(--ink);">Airin Aulia Rachman</b><br>
+        <span data-i18n="footerDesc">Building my future through dedication, experience, and continuous learning.</span>
+      </div>
+      <div>© 2026 Airin Aulia Rachman</div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div class="tag" id="mCat">Project</div>
+      <h3 id="mTitle">Project Title</h3>
+      <p class="mute" id="mSummary"></p>
+
+      <div class="modal-section">
+        <h4 data-i18n="modalProblemTitle">Problem &amp; Context</h4>
+        <p class="mute" id="mProblem" style="margin: 0; font-size: 0.92rem;"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modalHighlightsTitle">Key Highlights</h4>
+        <ul id="mHighlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modalToolsTitle">Tools &amp; Methods</h4>
+        <div class="tags-row" id="mTools" style="margin-bottom: 0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="backTop" class="back-top" aria-label="Back to top" title="Back to top">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
